@@ -1,5 +1,7 @@
 # ArxivSubjects.CondensedMatter
 
+Namespace for Condensed Matter subject constants.
+
 ``` swift
 enum CondensedMatter
 ```

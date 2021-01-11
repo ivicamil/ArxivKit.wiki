@@ -1,6 +1,6 @@
 # ArxivSubjects
 
-A namespace for Subject constants.
+Namespace for all Subject constants.
 
 ``` swift
 public enum ArxivSubjects

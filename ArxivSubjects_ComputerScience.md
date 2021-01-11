@@ -1,5 +1,7 @@
 # ArxivSubjects.ComputerScience
 
+Namespace for Compute Science subject constants.
+
 ``` swift
 enum ComputerScience
 ```

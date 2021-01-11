@@ -1,5 +1,7 @@
 # ArxivSubjects.ElectricalEngineeringAndSystemsScience
 
+Namespace for Electrical Engineering And Systems Science subject constants.
+
 ``` swift
 enum ElectricalEngineeringAndSystemsScience
 ```

@@ -8,7 +8,6 @@
   - [ArxivParser](./ArxivParser)
   - [ArxivQuery](./ArxivQuery)
   - [ArxivQuery.Field](./ArxivQuery.Field)
-  - [ArxivQuery.Field.Value](./ArxivQuery.Field.Value)
   - [ArxivRequest](./ArxivRequest)
   - [ArxivRequest.SearchScope](./ArxivRequest.SearchScope)
   - [ArxivRequest.SortingCriterion](./ArxivRequest.SortingCriterion)

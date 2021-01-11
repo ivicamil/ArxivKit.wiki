@@ -1,5 +1,7 @@
 # ArxivSubjects.OtherPhysicsSubjects
 
+Namespace for physics subject that are not classified under Condensed Matter, Astrophysics or Physics.
+
 ``` swift
 enum OtherPhysicsSubjects
 ```

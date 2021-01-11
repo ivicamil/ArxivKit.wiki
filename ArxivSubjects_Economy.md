@@ -1,5 +1,7 @@
 # ArxivSubjects.Economy
 
+Namespace for Economy subject constants.
+
 ``` swift
 enum Economy
 ```

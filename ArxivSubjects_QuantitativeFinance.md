@@ -1,5 +1,7 @@
 # ArxivSubjects.QuantitativeFinance
 
+Namespace for Quantitative Finance subject constants.
+
 ``` swift
 enum QuantitativeFinance
 ```

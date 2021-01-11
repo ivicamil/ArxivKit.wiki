@@ -1,5 +1,7 @@
 # ArxivSubjects.Statistics
 
+Namespace for Statistics subject constants.
+
 ``` swift
 enum Statistics
 ```

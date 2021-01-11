@@ -1,5 +1,7 @@
 # ArxivSubjects.Mathematics
 
+Namespace for Mathematics subject constants.
+
 ``` swift
 enum Mathematics
 ```

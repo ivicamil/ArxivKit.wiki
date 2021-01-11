@@ -1,5 +1,7 @@
 # ArxivSubjects.QuantitativeBiology
 
+Namespace for Quantitative Biology subject constants.
+
 ``` swift
 enum QuantitativeBiology
 ```

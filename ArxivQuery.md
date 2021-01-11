@@ -11,7 +11,7 @@ a query for retrieving articles published or updated in specified date interval 
 Queries can be combined to construct arbitrarily complex queries by using `allOf` and `anyOf` combinators.
 It is also possible to exclude articles matching a query by using `excluding` combinator.
 
-Use `search(in: Arxivrequest.SearchScope)` method to transform a query into an `ArxivRequest`.
+Use `makeRequest(scope:)` method or `ArxivRequest(scope:query)` to transform a query into an `ArxivRequest`.
 
 ## Properties
 
@@ -41,10 +41,10 @@ static func term(_ term: String, in field: Field) -> ArxivQuery
 
 ``` 
 - Parameter term: A string to search for.
-- Parameter in: A field too search for provided term.
+- Parameter in: An article field to search for provided term.
 ```
 
-Folowing infomration regarding the term string was copied from [arXiv.org](https://arxiv.org/search/)
+From [arxiv API manual](https://arxiv.org/help/api/user-manual):
 
 **Wildcards:**
 
@@ -79,24 +79,24 @@ static func subject(_ subject: ArxivSubject) -> ArxivQuery
 
   - subject: An arXive subject. Possible values are defined under `ArxivSubjects` namespace.
 
-### `submitted(_:)`
+### `submitted(in:)`
 
 Returns a query for retrieving the articles whose first version was published in provided date interval.
 
 ``` swift
-static func submitted(_ interval: DateInterval) -> ArxivQuery
+static func submitted(in interval: DateInterval) -> ArxivQuery
 ```
 
 #### Parameters
 
   - interval: A date interval.
 
-### `lastUpdated(_:)`
+### `lastUpdated(in:)`
 
 Returns a query for retrieving the articles whose most recent version was published in provided date interval.
 
 ``` swift
-static func lastUpdated(_ interval: DateInterval) -> ArxivQuery
+static func lastUpdated(in interval: DateInterval) -> ArxivQuery
 ```
 
 #### Parameters

@@ -1,5 +1,7 @@
 # ArxivSubjects.Astrophysics
 
+Namespace for Astrophysics subject constants.
+
 ``` swift
 enum Astrophysics
 ```

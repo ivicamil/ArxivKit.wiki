@@ -12,7 +12,6 @@
     Defines search criteria for arXiv request.
   - [ArxivQuery.Field](./ArxivQuery_Field):
     `ArxivQuery.Field` is used to restrict term search to specific article field.
-  - [ArxivQuery.Field.Value](./ArxivQuery_Field_Value)
   - [ArxivRequest](./ArxivRequest):
     `ArxivRequest` is a full sppecification of an arXiv API request.
   - [ArxivRequest.SortingCriterion](./ArxivRequest_SortingCriterion):
@@ -32,18 +31,30 @@
   - [ArxivKitError](./ArxivKitError):
     `ArxivKit` error.
   - [ArxivSubjects](./ArxivSubjects):
-    A namespace for Subject constants.
-  - [ArxivSubjects.OtherPhysicsSubjects](./ArxivSubjects_OtherPhysicsSubjects)
-  - [ArxivSubjects.CondensedMatter](./ArxivSubjects_CondensedMatter)
-  - [ArxivSubjects.Economy](./ArxivSubjects_Economy)
-  - [ArxivSubjects.Statistics](./ArxivSubjects_Statistics)
-  - [ArxivSubjects.ComputerScience](./ArxivSubjects_ComputerScience)
-  - [ArxivSubjects.Astrophysics](./ArxivSubjects_Astrophysics)
-  - [ArxivSubjects.ElectricalEngineeringAndSystemsScience](./ArxivSubjects_ElectricalEngineeringAndSystemsScience)
-  - [ArxivSubjects.QuantitativeBiology](./ArxivSubjects_QuantitativeBiology)
-  - [ArxivSubjects.Mathematics](./ArxivSubjects_Mathematics)
-  - [ArxivSubjects.QuantitativeFinance](./ArxivSubjects_QuantitativeFinance)
-  - [ArxivSubjects.Physics](./ArxivSubjects_Physics)
-  - [ArxivSubjects.NonlinearSciences](./ArxivSubjects_NonlinearSciences)
+    Namespace for all Subject constants.
+  - [ArxivSubjects.OtherPhysicsSubjects](./ArxivSubjects_OtherPhysicsSubjects):
+    Namespace for physics subject that are not classified under Condensed Matter, Astrophysics or Physics.
+  - [ArxivSubjects.CondensedMatter](./ArxivSubjects_CondensedMatter):
+    Namespace for Condensed Matter subject constants.
+  - [ArxivSubjects.Economy](./ArxivSubjects_Economy):
+    Namespace for Economy subject constants.
+  - [ArxivSubjects.Statistics](./ArxivSubjects_Statistics):
+    Namespace for Statistics subject constants.
+  - [ArxivSubjects.ComputerScience](./ArxivSubjects_ComputerScience):
+    Namespace for Compute Science subject constants.
+  - [ArxivSubjects.Astrophysics](./ArxivSubjects_Astrophysics):
+    Namespace for Astrophysics subject constants.
+  - [ArxivSubjects.ElectricalEngineeringAndSystemsScience](./ArxivSubjects_ElectricalEngineeringAndSystemsScience):
+    Namespace for Electrical Engineering And Systems Science subject constants.
+  - [ArxivSubjects.QuantitativeBiology](./ArxivSubjects_QuantitativeBiology):
+    Namespace for Quantitative Biology subject constants.
+  - [ArxivSubjects.Mathematics](./ArxivSubjects_Mathematics):
+    Namespace for Mathematics subject constants.
+  - [ArxivSubjects.QuantitativeFinance](./ArxivSubjects_QuantitativeFinance):
+    Namespace for Quantitative Finance subject constants.
+  - [ArxivSubjects.Physics](./ArxivSubjects_Physics):
+    Namespace for Physics subject constants.
+  - [ArxivSubjects.NonlinearSciences](./ArxivSubjects_NonlinearSciences):
+    Namespace for Physics Nonlinear Sciences constants.
   - [Utilities](./Utilities):
     Utilites used for library development and debugging.

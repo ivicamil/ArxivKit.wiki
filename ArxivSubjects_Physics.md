@@ -1,5 +1,7 @@
 # ArxivSubjects.Physics
 
+Namespace for Physics subject constants.
+
 ``` swift
 enum Physics
 ```

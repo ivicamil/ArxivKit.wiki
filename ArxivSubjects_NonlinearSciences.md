@@ -1,5 +1,7 @@
 # ArxivSubjects.NonlinearSciences
 
+Namespace for Physics Nonlinear Sciences constants.
+
 ``` swift
 enum NonlinearSciences
 ```
