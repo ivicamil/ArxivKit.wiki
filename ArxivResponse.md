@@ -1,6 +1,6 @@
 # ArxivResponse
 
-`ArxivResponse` is parsed arXiv API reponse.
+A parsed arXiv API reponse.
 
 ``` swift
 public struct ArxivResponse
@@ -14,15 +14,15 @@ public struct ArxivResponse
 
 ### `id`
 
-Returns the value of arXiv feed id element.
+Returns the value of arXiv feed `id` element.
 
 ``` swift
-var id = ""
+var id: String
 ```
 
 From [arxiv API manual](https://arxiv.org/help/api/user-manual):
 
-The <id> element serves as a unique id for query defined by reponse's `title`,
+The `<id>` element serves as a unique id for query defined by reponse's `title`,
 and is useful if you are writing a program such as a feed reader that wants to keep track of all the feeds requested in the past.
 This id can then be used as a key in a database.
 
@@ -30,40 +30,40 @@ The id is guaranteed to be unique for each query.
 
 ### `title`
 
-Returns the value of arXiv feed title element.
+Returns the value of arXiv feed `title` element.
 
 ``` swift
-var title = ""
+var title: String
 ```
 
 From [arxiv API manual](https://arxiv.org/help/api/user-manual):
 
 The title contains a canonicalized version of the query used to call the API.
 The canonicalization includes all parameters, using their defaults if they were not included,
-and always puts them in the order search\_query,id\_list,start,max\_results,
+and always puts them in the order search\_query, id\_list, start, max\_results,
 even if they were specified in a different order in the actual query.
 
 ### `link`
 
-Returns the value of arXiv feed link element.
+Returns the value of arXiv feed `link` element.
 
 ``` swift
-var link = URL(string: "https://arxiv.org/")!
+var link: URL
 ```
 
 From [arxiv API manual](https://arxiv.org/help/api/user-manual):
 
-The <link> element provides a URL that can be used to retrieve this feed again.
+The `<link>` element provides a URL that can be used to retrieve this feed again.
 
 Note that the url in the link represents the canonicalized version of the query.
-The <link> provides a GET requestable url, even if the original request was done via POST.
+The `<link>` provides a `GET` requestable url, even if the original request was done via `POST`.
 
 ### `updated`
 
-Returns the value of arXiv feed updated element.
+Returns the value of arXiv feed `updated` element.
 
 ``` swift
-var updated
+var updated: Date
 ```
 
 From [arxiv API manual](https://arxiv.org/help/api/user-manual):
@@ -80,36 +80,34 @@ and of course you are free to play around with the API while you are developing 
 
 ### `totalResults`
 
-Returns total number of articles matching the query defined by `ArxiveRequest`.
+Returns total number of articles matching the query as specified by `ArxiveRequest`.
 
 ``` swift
-var totalResults = 0
+var totalResults: Int
 ```
 
 ### `startIndex`
 
-Returns zero-based index of the first article in the list of total results,
-set by `startIndex(_)` on `an ArxiveRequest`.
+Returns zero-based index of the first article in response as specified by `ArxiveRequest`,
 
 ``` swift
-var startIndex = 0
+var startIndex: Int
 ```
 
 ### `itemsPerPage`
 
-Returns maximum number of article per response,
-set by `itemsPerPage(_)` on `an ArxiveRequest`.
+Returns maximum number of article per response as specified by `ArxiveRequest`,
 
 ``` swift
-var itemsPerPage = 0
+var itemsPerPage: Int
 ```
 
 ### `entries`
 
-Returns an array od articles matching the query defined by `ArxiveRequest`.
+Returns an array od articles matching the query specified by `ArxiveRequest`.
 
 ``` swift
-var entries: [ArxivEntry] = []
+var entries: [ArxivEntry]
 ```
 
 ### `numberOfPages`
@@ -122,15 +120,17 @@ var numberOfPages: Int
 
 ### `currentPage`
 
-Returns zero-based current page index of the reponse.
+Returns zero-based index for current page.
 
 ``` swift
 var currentPage: Int
 ```
 
+> 
+
 ### `previousPageStartIndex`
 
-Returns zero-based start index of the previous page, or `nil` if `currentPage ==  0`.
+Returns zero-based `startIndex` of the previous page, or `nil` if `currentPage ==  0`.
 
 ``` swift
 var previousPageStartIndex: Int?
@@ -138,7 +138,7 @@ var previousPageStartIndex: Int?
 
 ### `nextPageStartIndex`
 
-Returns zero-based start index of the next page, or `nil` if `currentPage == numberOfPages - 1`.
+Returns zero-based `startIndex` of the next page, or `nil` if `currentPage == numberOfPages - 1`.
 
 ``` swift
 var nextPageStartIndex: Int?
@@ -146,7 +146,7 @@ var nextPageStartIndex: Int?
 
 ### `lastPageStartIndex`
 
-Returns zero-based start index of the last page.
+Returns zero-based `startIndex` of the last page.
 
 ``` swift
 var lastPageStartIndex: Int

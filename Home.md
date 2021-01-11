@@ -1,39 +1,39 @@
 # Types
 
   - [ArxivEntry](./ArxivEntry):
-    `ArxivEntry` is a single parsed `entry` element from arXiv API reponse.
+    A single parsed `entry` element from arXiv API reponse.
   - [ArxivEntry.Author](./ArxivEntry_Author):
-    Encapsulates information about a single autor.
+    A single parsed `author` element from arXiv API reponse.
   - [ArxivFetchTask](./ArxivFetchTask):
-    A task used for fetching and parsing given `ArxivRequest`.
+    A task used for fetching and parsing articles specified by `ArxivRequest`.
   - [ArxivParser](./ArxivParser):
     A parser for arXiv API atom feed.
   - [ArxivQuery](./ArxivQuery):
-    Defines search criteria for arXiv request.
+    Specifies search criteria for arXiv request.
   - [ArxivQuery.Field](./ArxivQuery_Field):
-    `ArxivQuery.Field` is used to restrict term search to specific article field.
+    Used to restrict term search to specific article field.
   - [ArxivRequest](./ArxivRequest):
-    `ArxivRequest` is a full sppecification of an arXiv API request.
+    A full sppecification of an arXiv API request.
   - [ArxivRequest.SortingCriterion](./ArxivRequest_SortingCriterion):
-    Defines sorting criteria for  articles returned by API calls.
+    Specifies sorting criteria for  articles returned by API calls.
   - [ArxivRequest.SortingOrder](./ArxivRequest_SortingOrder):
-    Defines sorting order for articles returned by API calls.
+    Specifies sorting order for articles returned by API calls.
   - [ArxivRequest.SearchScope](./ArxivRequest_SearchScope):
     Defines scope of the articles to be matched against an `ArxivQuery`.
   - [ArxivResponse](./ArxivResponse):
-    `ArxivResponse` is parsed arXiv API reponse.
+    A parsed arXiv API reponse.
   - [ArxivSession](./ArxivSession):
-    `ArxivSession`enapsulates network communication and keeps track of individual fetch tasks.
+    Enapsulates network communication and keeps track of individual fetch tasks.
   - [ArxivSubject](./ArxivSubject):
     Representation of a single searchable arXiv subject.
   - [SubjectTree](./SubjectTree):
-    Recursive tree structure used for grouping of arXive subjects.
+    Recursive tree structure used for grouping arXiv subjects.
   - [ArxivKitError](./ArxivKitError):
-    `ArxivKit` error.
+    Defines errors that can be returned from `ArxivKit` APIs.
   - [ArxivSubjects](./ArxivSubjects):
     Namespace for all Subject constants.
   - [ArxivSubjects.OtherPhysicsSubjects](./ArxivSubjects_OtherPhysicsSubjects):
-    Namespace for physics subject that are not classified under Condensed Matter, Astrophysics or Physics.
+    Namespace for physics subject that are not classified under Physics, Astrophysics, Condensed Matter or Nonlinear Sciences .
   - [ArxivSubjects.CondensedMatter](./ArxivSubjects_CondensedMatter):
     Namespace for Condensed Matter subject constants.
   - [ArxivSubjects.Economy](./ArxivSubjects_Economy):

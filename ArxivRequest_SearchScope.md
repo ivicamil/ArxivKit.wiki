@@ -16,17 +16,19 @@ Match a query against all available articles.
 case anyArticle
 ```
 
-### `articlesWithIDs`
+### `specificArticles`
 
 Match a query only against the articles specified by provided IDs.
 
 ``` swift
-case articlesWithIDs(: [String])
+case specificArticles(idList: [String])
 ```
 
 ## Properties
 
 ### `idList`
+
+A list of arXiv IDs defining the scope or empty list if `self == .anyArticle`.
 
 ``` swift
 var idList: [String]

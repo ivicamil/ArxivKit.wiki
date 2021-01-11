@@ -1,6 +1,6 @@
 # ArxivRequest.SortingOrder
 
-Defines sorting order for articles returned by API calls.
+Specifies sorting order for articles returned by API calls.
 
 ``` swift
 public struct SortingOrder

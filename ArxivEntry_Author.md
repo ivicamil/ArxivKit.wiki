@@ -1,6 +1,6 @@
 # ArxivEntry.Author
 
-Encapsulates information about a single autor.
+A single parsed `author` element from arXiv API reponse.
 
 ``` swift
 public struct Author: Hashable
@@ -17,7 +17,7 @@ public struct Author: Hashable
 Returns author's name.
 
 ``` swift
-var name = ""
+var name: String
 ```
 
 ### `affiliation`
@@ -25,5 +25,5 @@ var name = ""
 Returns author's affiliation.
 
 ``` swift
-var affiliation = ""
+var affiliation: String
 ```

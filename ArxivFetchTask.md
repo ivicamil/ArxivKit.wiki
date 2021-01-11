@@ -1,19 +1,19 @@
 # ArxivFetchTask
 
-A task used for fetching and parsing given `ArxivRequest`.
+A task used for fetching and parsing articles specified by `ArxivRequest`.
 
 ``` swift
 public final class ArxivFetchTask
 ```
 
-Instances of the class are created indirectly, by `ArxivSession` object,
-which retains created tasks and releases them upon completion.
+Instances of the class are created indirectly, by `ArxivSession` object.
+The session retains created tasks and releases them upon completion.
 
 ## Properties
 
 ### `request`
 
-Returns request used for creating the task.
+Returns request specifying articles to be fetched by the task.
 
 ``` swift
 let request: ArxivRequest

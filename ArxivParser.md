@@ -27,7 +27,7 @@ func parse(responseData: Data, completion: @escaping (Result<ArxivResponse, Arxi
 ```
 
 The completion handler takes a single `Result` argument, which is either a succesfuly
-parsed response, or an error if one occurs.
+parsed `ArxivResponse`, or an `ArxivKitError`, if one occurs.
 
 #### Parameters
 

@@ -1,25 +1,18 @@
 # ArxivQuery
 
-Defines search criteria for arXiv request.
+Specifies search criteria for arXiv request.
 
 ``` swift
 public struct ArxivQuery
 ```
 
 `ArxivQuery` represents either a search term in specified article field,
-a query for retrieving articles published or updated in specified date interval or articles categorised under specified subject.
+a date intervarl in which desired articles were published or updated or an arXive subject.
+
 Queries can be combined to construct arbitrarily complex queries by using `allOf` and `anyOf` combinators.
 It is also possible to exclude articles matching a query by using `excluding` combinator.
 
-Use `makeRequest(scope:)` method or `ArxivRequest(scope:query)` to transform a query into an `ArxivRequest`.
-
 ## Properties
-
-### `empty`
-
-``` swift
-var empty: ArxivQuery
-```
 
 ### `string`
 
@@ -41,7 +34,7 @@ static func term(_ term: String, in field: Field) -> ArxivQuery
 
 ``` 
 - Parameter term: A string to search for.
-- Parameter in: An article field to search for provided term.
+- Parameter in: An article field to be searched for provided term.
 ```
 
 From [arxiv API manual](https://arxiv.org/help/api/user-manual):
@@ -89,7 +82,7 @@ static func submitted(in interval: DateInterval) -> ArxivQuery
 
 #### Parameters
 
-  - interval: A date interval.
+  - interval: Desired time interval.
 
 ### `lastUpdated(in:)`
 
@@ -101,23 +94,11 @@ static func lastUpdated(in interval: DateInterval) -> ArxivQuery
 
 #### Parameters
 
-  - interval: A date interval.
-
-### `and(_:)`
-
-``` swift
-private func and(_ anotherQuery: ArxivQuery) -> ArxivQuery
-```
-
-### `or(_:)`
-
-``` swift
-private func or(_ anotherQuery: ArxivQuery) -> ArxivQuery
-```
+  - interval: Desired time interval.
 
 ### `excluding(_:)`
 
-Returns a query for retrieving the articles matching the query **AND NOT** the provided argument query.
+Returns a new query for retrieving the articles matching the query **AND NOT** the provided argument query.
 
 ``` swift
 func excluding(_ anotherQuery: ArxivQuery) -> ArxivQuery
@@ -129,31 +110,31 @@ func excluding(_ anotherQuery: ArxivQuery) -> ArxivQuery
 
 ### `allOf(_:_:_:)`
 
-Returns a query for retrieving the articles matching **ALL** of the provided subqueries.
+Returns a new query for retrieving the articles matching **ALL** of the provided subqueries.
 
 ``` swift
-static func allOf(_ first: ArxivQuery, _ second: ArxivQuery, _ otherQueries: ArxivQuery) -> ArxivQuery
+static func allOf(_ firstQuery: ArxivQuery, _ secondQuery: ArxivQuery, _ otherQueries: ArxivQuery) -> ArxivQuery
 ```
 
 #### Parameters
 
-  - first: The first subquery.
-  - second: The second subquery.
-  - otherQueries: Any number of subqueries.
+  - firstQuery: The first subquery.
+  - secondQuery: The second subquery.
+  - otherQueries: Additional optional subqueries.
 
 ### `anyOf(_:_:_:)`
 
 Returns a query for retrieving the articles matching **ANY** of the provided subqueries.
 
 ``` swift
-static func anyOf(_ first: ArxivQuery, _ second: ArxivQuery, _ otherQueries: ArxivQuery) -> ArxivQuery
+static func anyOf(_ firstQuery: ArxivQuery, _ secondQuery: ArxivQuery, _ otherQueries: ArxivQuery) -> ArxivQuery
 ```
 
 #### Parameters
 
-  - first: The first subquery.
-  - second: The second subquery.
-  - otherQueries: Any number of subqueries.
+  - firstQuery: The first subquery.
+  - secondQuery: The second subquery.
+  - otherQueries: Additional optional subqueries.
 
 ### `makeRequest(scope:)`
 
@@ -163,11 +144,12 @@ Creates a request for retrieving the articles matching the query and belonging t
 func makeRequest(scope: ArxivRequest.SearchScope = .anyArticle) -> ArxivRequest
 ```
 
-If `articlesWithIDs([Strng])` scope is provided, only the articles with specified IDs will be matched againt the query.
+If `specificArticles(idList:)` scope is provided, only the articles with specified IDs will be matched againt the query.
 
-To retrieve a specific version of an article, end the corresponding ID with`vN` suffix where `N` is the desired version number. If an identifier without the suffix is provided,
-the most recent version will be retrieved. `ArxivEntry` type has a few  properties for getting the version and and different versioned IDs of the corresponing article.
-For detailed explanation of arXiv identifiers refer to [this link](https://arxiv.org/help/arxiv_identifier).
+To retrieve a specific version of an article, end the corresponding ID with `vN` suffix where `N` is the desired version number. If an identifier without the suffix is provided,
+the most recent version will be retrieved. `ArxivEntry` type has properties for getting the version and versioned IDs of the corresponing article.
+
+For detailed explanation of arXiv identifiers see [arXiv help](https://arxiv.org/help/arxiv_identifier).
 
 #### Parameters
 

@@ -1,6 +1,6 @@
 # ArxivKitError
 
-`ArxivKit` error.
+Defines errors that can be returned from `ArxivKit` APIs.
 
 ``` swift
 public enum ArxivKitError
@@ -14,17 +14,17 @@ public enum ArxivKitError
 
 ### `invalidRequest`
 
-Returned if `ArxivReqeust` URL can not be constructed.
+Returned if `ArxivReqeust` URL cannot be constructed.
 
 ``` swift
 case invalidRequest
 ```
 
-This error should never occur, but it is included as `Error` rather than precondition for future comptaibility.
+> 
 
 ### `taskCanceled`
 
-Returned when`ArxivFetchTask` is explicitely canceled.
+Returned when`ArxivFetchTask` is explicitly canceled.
 
 ``` swift
 case taskCanceled
@@ -32,7 +32,7 @@ case taskCanceled
 
 ### `parsingCanceled`
 
-Returned when`ArxivParser` is explicitely aborted.
+Returned when`ArxivParser` is explicitly aborted.
 
 ``` swift
 case parsingCanceled
@@ -40,7 +40,8 @@ case parsingCanceled
 
 ### `urlDomainError`
 
-Any URL related error. Provided argument is from [NSURLErrorDomain](https:​//developer.apple.com/documentation/foundation/nsurlerrordomain).
+Any neworking-related error that caused failure of a fetch task.
+Provided argument is from [NSURLErrorDomain](https:​//developer.apple.com/documentation/foundation/nsurlerrordomain).
 
 ``` swift
 case urlDomainError(: Error)
@@ -57,7 +58,7 @@ case apiError(: String)
 ### `parseError`
 
 Returned when XML parser reports a parsing error.
-Provided argument has a code listed in [XMLParser.ErrorCode](https:​//developer.apple.com/documentation/foundation/xmlparser/errorcode)
+Provided argument has a codes  from [XMLParser.ErrorCode](https:​//developer.apple.com/documentation/foundation/xmlparser/errorcode)
 
 ``` swift
 case parseError(: Error)
@@ -66,10 +67,8 @@ case parseError(: Error)
 ### `validationError`
 
 Returned when XML parser reports a validation error.
-Provided argument has a code listed in [XMLParser.ErrorCode](https:​//developer.apple.com/documentation/foundation/xmlparser/errorcode)
+Provided argument has a codes  from [XMLParser.ErrorCode](https:​//developer.apple.com/documentation/foundation/xmlparser/errorcode)
 
 ``` swift
 case validationError(: Error)
 ```
-
-This error should never occur, but it is included as `Error` rather than precondition for future comptaibility.

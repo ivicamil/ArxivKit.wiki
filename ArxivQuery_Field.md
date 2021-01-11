@@ -1,32 +1,18 @@
 # ArxivQuery.Field
 
-`ArxivQuery.Field` is used to restrict term search to specific article field.
+Used to restrict term search to specific article field.
 
 ``` swift
-struct Field
+public struct Field
 ```
 
 To search given term in any field, use `ArxivQuery.Field.any`.
 
-## Initializers
-
-### `init(_:)`
-
-``` swift
-private init(_ field: Value)
-```
-
 ## Properties
-
-### `value`
-
-``` swift
-let value: Value
-```
 
 ### `title`
 
-Used to define a query for retrieving the articles containing a term in the title.
+Search sor a term inside the title.
 
 ``` swift
 var title
@@ -34,7 +20,7 @@ var title
 
 ### `abstract`
 
-Used to define a query for retrieving the articles containing a term in the abstract (summary).
+Search sor a term inside the abstract (summary).
 
 ``` swift
 var abstract
@@ -42,7 +28,7 @@ var abstract
 
 ### `author`
 
-Used to define a query for retrieving the articles containing a term in the authors' names.
+Search sor a term inside the authors' names.
 
 ``` swift
 var author
@@ -50,7 +36,7 @@ var author
 
 ### `comment`
 
-Used to define a query for retrieving the articles containing a term in the comment.
+Search sor a term inside in the comment.
 
 ``` swift
 var comment
@@ -58,7 +44,7 @@ var comment
 
 ### `journalReference`
 
-Used to define a query for retrieving the articles containing a term in the journal reference.
+Search sor a term inside the journal reference.
 
 ``` swift
 var journalReference
@@ -66,7 +52,7 @@ var journalReference
 
 ### `reportNumber`
 
-Used to define a query for retrieving the articles containing a term in the report number.
+Search sor a term inside the report number.
 
 ``` swift
 var reportNumber
@@ -74,7 +60,7 @@ var reportNumber
 
 ### `any`
 
-Used to define a query for retrieving the articles containing a term in any field.
+Search sor a term inside any field.
 
 ``` swift
 var any

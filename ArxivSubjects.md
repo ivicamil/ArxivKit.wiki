@@ -6,11 +6,37 @@ Namespace for all Subject constants.
 public enum ArxivSubjects
 ```
 
+It contains following nested subject namespaces:
+
+  - `Physics`
+
+  - `Astrophysics`
+
+  - `CondensedMatter`
+
+  - `NonlinearSciences`
+
+  - `OtherPhysicsSubjects`
+
+  - `Mathematics`
+
+  - `ComputerScience`
+
+  - `QuantitativeBiology`
+
+  - `ElectricalEngineeringAndSystemsScience`
+
+  - `Statistics`
+
+  - `QuantitativeFinance`
+
+  - `Economy`
+
 ## Properties
 
 ### `all`
 
-Returns a `SubjectTree` that can be used to recursively enumerate all available subjects
+Returns a tree that can be used to recursively enumerate all available subjects
 and their groupings as organised on [arXiv.org](https:​//arxiv.org).
 
 ``` swift

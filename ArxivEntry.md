@@ -1,6 +1,6 @@
 # ArxivEntry
 
-`ArxivEntry` is a single parsed `entry` element from arXiv API reponse.
+A single parsed `entry` element from arXiv API reponse.
 
 ``` swift
 public struct ArxivEntry: Hashable, Identifiable
@@ -17,31 +17,33 @@ public struct ArxivEntry: Hashable, Identifiable
 Returns arXiv identifier of the article.
 
 ``` swift
-var id = ""
+var id: String
 ```
 
-For detailed explanation of arXiv identifiers refer to [this link](https://arxiv.org/help/arxiv_identifier).
+For detailed explanation of arXiv identifiers see [arXiv.org help](https://arxiv.org/help/arxiv_identifier).
 
 ### `title`
 
 Returnes article's title.
 
 ``` swift
-var title = ""
+var title: String
 ```
 
 ### `published`
 
+Returnes the date in which the first version of the article was submitted and processed.
+
 ``` swift
-var published
+var published: Date
 ```
 
 ### `updated`
 
-Returned date on which the version of article described by this ebtry was submitted and processed.
+Returned the date on which the current version of the article  was submitted and processed.
 
 ``` swift
-var updated
+var updated: Date
 ```
 
 ### `summary`
@@ -49,7 +51,7 @@ var updated
 Returnes article's abstract.
 
 ``` swift
-var summary = ""
+var summary: String
 ```
 
 ### `authors`
@@ -57,7 +59,7 @@ var summary = ""
 Returnes an array of article's authors.
 
 ``` swift
-var authors: [Author] = []
+var authors: [Author]
 ```
 
 ### `categories`
@@ -65,10 +67,10 @@ var authors: [Author] = []
 Returns an array of all arXiv, ACM, or MSC category symbols describing article's classification.
 
 ``` swift
-var categories: [String] = []
+var categories: [String]
 ```
 
-For detailed explanation of article categorisation reffer to [this link](https://arxiv.org/help/prep).
+For detailed explanation of article categorisation see [arXiv.org help](https://arxiv.org/help/prep).
 
 If an element from the returned list is arXiv category symbol,
 it can be used as the argument for `ArxivSubject.init?(symbol:)`.
@@ -76,13 +78,13 @@ Constructed value can then be used for retrieving articles belonging to the subj
 
 ### `primaryCategory`
 
-Returns a symbol of articles primary category.
+Returns a symbol of article's primary category.
 
 ``` swift
-var primaryCategory = ""
+var primaryCategory: String
 ```
 
-For detailed explanation of article categorisation reffer to [this link](https://arxiv.org/help/prep).
+For detailed explanation of article categorisation see [arXiv.org help](https://arxiv.org/help/prep).
 
 If the returned value is arXiv category symbol,
 it can be used as the argument for `ArxivSubject.init?(symbol:)`.
@@ -93,7 +95,7 @@ Constructed value can then be used for retrieving articles belonging to the subj
 Returns URL to article's abstract page.
 
 ``` swift
-var abstractURL = URL(string: "https://arxiv.org/")!
+var abstractURL: URL
 ```
 
 ### `pdfURL`
@@ -101,7 +103,7 @@ var abstractURL = URL(string: "https://arxiv.org/")!
 Returns URL to article's full text PDF file.
 
 ``` swift
-var pdfURL = URL(string: "https://arxiv.org/")!
+var pdfURL: URL
 ```
 
 ### `doiURL`
@@ -109,7 +111,7 @@ var pdfURL = URL(string: "https://arxiv.org/")!
 Returns URL to article's resolved DOI page if available, or `nil` otherwise.
 
 ``` swift
-var doiURL: URL? = nil
+var doiURL: URL?
 ```
 
 ### `comment`
@@ -117,23 +119,23 @@ var doiURL: URL? = nil
 Returns authors' comment of the article.
 
 ``` swift
-var comment = ""
+var comment: String
 ```
 
 ### `journalReference`
 
-Returnes a  journal reference for the article. If the reference is not prvoded, empty string is returned.
+Returnes a  journal reference for the article
 
 ``` swift
-var journalReference = ""
+var journalReference: String
 ```
 
 ### `doi`
 
-Returnes a  DOI for the article. If the DOI is not prvoded, empty string is returned.
+Returnes a  DOI for the article if one is provided or empty string otherwise.
 
 ``` swift
-var doi = ""
+var doi: String
 ```
 
 ### `description`
@@ -144,7 +146,7 @@ var description: String
 
 ### `example`
 
-Returns an example of parsed arXiv entry.
+Returns an example of parsed arXiv API response `entry` element.
 
 ``` swift
 var example: ArxivEntry
@@ -152,7 +154,7 @@ var example: ArxivEntry
 
 ### `version`
 
-Returns version of the article represented by the entry or `nil` if the `id` is without verrsion suffix.
+Returns version number of the article or `nil` if the `id` is without verrsion suffix.
 
 ``` swift
 var version: Int?
@@ -160,15 +162,17 @@ var version: Int?
 
 ### `latestVersionID`
 
-Returns the `id` without version suffix,  which can be used for fetching the latest version of the article.
+Returns `id` without version suffix.
 
 ``` swift
 var latestVersionID: String
 ```
 
+Returned value can be used for fetching the latest version of the article.
+
 ### `allVersionsIDs`
 
-Returns an array of IDs for all available versions in ascending order.
+Returns an array of IDs for all available versions of the article in ascending order.
 
 ``` swift
 var allVersionsIDs: [String]
