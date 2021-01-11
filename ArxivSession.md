@@ -13,36 +13,17 @@ or even a single instance for the entire app or command line tool.
 
 ## Initializers
 
-### `init(minimalDelayBetweenTasks:)`
+### `init(urlSessionConfiguration:)`
 
-Creates a session with specified minimal delay between the tasks.
+Creates a session using provided configuration.
 
 ``` swift
-public init(minimalDelayBetweenTasks: TimeInterval = 0)
+public init(urlSessionConfiguration: URLSessionConfiguration = .default)
 ```
 
-Default value of the delay is 0 seconds. Provided negative values are ignorred. If multiple tasks are programatically run in a raw,
-a 3 seconds delay between the tasks is recomended by [arxiv API manual](https://arxiv.org/help/api/user-manual).
+If no configuration is provided, `URLSessionConfiguration.default` is used.
 
 > 
-
-#### Parameters
-
-  - minimalDelayBetweenTasks: Minimal number of seconds to wait before running the next queued task.
-
-## Properties
-
-### `minimalDelayBetweenTasks`
-
-Minimal number of seconds to wait before starting the next queued task.
-
-``` swift
-let minimalDelayBetweenTasks: TimeInterval
-```
-
-Default value of this property is `0`, which is suitable for cases where tasks are manualy triggered by users (e.g. in apps).
-If multiple tasks are programatically run in a raw,
-a 3 seconds delay between the tasks is recomended by [arxiv API manual](https://arxiv.org/help/api/user-manual).
 
 ## Methods
 

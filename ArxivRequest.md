@@ -113,16 +113,19 @@ var url: URL?
 
 ## Methods
 
-### `fetch(using:completion:)`
+### `fetch(using:delay:completion:)`
 
 Returns and runs a task for fetching and parsing articles described by the request, by using provided session.
 
 ``` swift
-@discardableResult func fetch(using session: ArxivSession, completion: @escaping (Result<ArxivResponse, ArxivKitError>) -> ()) -> ArxivFetchTask
+@discardableResult func fetch(using session: ArxivSession, delay: Double = 0, completion: @escaping (Result<ArxivResponse, ArxivKitError>) -> ()) -> ArxivFetchTask
 ```
 
 The completion handler takes a single `Result` argument, which is either a succesfuly
 parsed `ArxivResponse`, or an `ArxivKitError`, if one occurs.
+
+Default value of the delay is 0 seconds. Provided negative values are ignorred. If multiple tasks are programatically run in a raw,
+a 3 seconds delay between the tasks is recomended by [arxiv API manual](https://arxiv.org/help/api/user-manual).
 
 > 
 
@@ -130,6 +133,7 @@ parsed `ArxivResponse`, or an `ArxivKitError`, if one occurs.
 
   - session: An `ArxivSession` object used for creating and running the task.
   - completion: A function to be called after the task finishes.
+  - delay: Minimal number of seconds before the task starts.
 
 ### `sortedBy(_:)`
 

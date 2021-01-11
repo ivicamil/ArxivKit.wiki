@@ -21,13 +21,20 @@ let request: ArxivRequest
 
 ## Methods
 
-### `run()`
+### `run(delay:)`
 
 Runs the task.
 
 ``` swift
-public func run()
+public func run(delay: Double = 0.0)
 ```
+
+Default value of the delay is 0 seconds. Provided negative values are ignorred. If multiple tasks are programatically run in a raw,
+a 3 seconds delay between the tasks is recomended by [arxiv API manual](https://arxiv.org/help/api/user-manual).
+
+#### Parameters
+
+  - delay: Minimal number of seconds before the task starts.
 
 ### `cancel()`
 
