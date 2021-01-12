@@ -28,10 +28,12 @@
     Representation of a single searchable arXiv subject.
   - [SubjectTree](./SubjectTree):
     Recursive tree structure used for grouping arXiv subjects.
-  - [ArxivCalendarUnit](./ArxivCalendarUnit):
-    Calendar components relevant for searching arXiv articles by date.
   - [ArxivKitError](./ArxivKitError):
     Defines errors that can be returned from `ArxivKit` APIs.
+  - [PastPeriodFromNow](./PastPeriodFromNow):
+    Represents a period from point in the past to now, defined in days,weeks, months or years.
+  - [PastPeriodFromNow.CalendarUnit](./PastPeriodFromNow_CalendarUnit):
+    Calendar components relevant for searching arXiv articles by date.
   - [ArxivSubjects](./ArxivSubjects):
     Namespace for all Subject constants.
   - [ArxivSubjects.OtherPhysicsSubjects](./ArxivSubjects_OtherPhysicsSubjects):

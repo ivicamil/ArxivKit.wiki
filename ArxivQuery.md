@@ -80,7 +80,7 @@ static func subject(_ subject: ArxivSubject) -> ArxivQuery
 
 ### `sumbitted(in:)`
 
-Returns a query for retrieving the articles whose first version was published in provided date interval.
+Returns a query for retrieving the articles whose first version was published in provided interval.
 
 ``` swift
 static func sumbitted(in interval: DateInterval) -> ArxivQuery
@@ -88,23 +88,11 @@ static func sumbitted(in interval: DateInterval) -> ArxivQuery
 
 #### Parameters
 
-  - interval: Desired time interval.
-
-### `sumbitted(in:)`
-
-Returns a query for retrieving the articles whose first version was published in provided date interval.
-
-``` swift
-static func sumbitted(in interval: DateInterval?) -> ArxivQuery?
-```
-
-#### Parameters
-
-  - interval: Desired time interval.
+  - interval: Desired date interval.
 
 ### `lastUpdated(in:)`
 
-Returns a query for retrieving the articles whose most recent version was published in provided date interval.
+Returns a query for retrieving the articles whose most recent version was published in provided interval.
 
 ``` swift
 static func lastUpdated(in interval: DateInterval) -> ArxivQuery
@@ -112,19 +100,31 @@ static func lastUpdated(in interval: DateInterval) -> ArxivQuery
 
 #### Parameters
 
-  - interval: Desired time interval.
+  - interval: Desired date interval.
 
-### `lastUpdated(in:)`
+### `submitted(in:)`
 
-Returns a query for retrieving the articles whose most recent version was published in provided date interval.
+Returns a query for retrieving the articles whose most recent version was published in provided interval.
 
 ``` swift
-static func lastUpdated(in interval: DateInterval?) -> ArxivQuery?
+static func submitted(in period: PastPeriodFromNow) -> ArxivQuery
 ```
 
 #### Parameters
 
-  - interval: Desired time interval.
+  - interval: Desired date interval.
+
+### `lastUpdated(in:)`
+
+Returns a query for retrieving the articles whose most recent version was published in provided time period.
+
+``` swift
+static func lastUpdated(in period: PastPeriodFromNow) -> ArxivQuery
+```
+
+#### Parameters
+
+  - period: Desired time period.
 
 ### `excluding(_:)`
 
