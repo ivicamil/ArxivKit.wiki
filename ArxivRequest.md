@@ -89,7 +89,7 @@ var itemsPerPage: Int
 
 ### `sortingCriterion`
 
-Returns sorting criterion for returned articles. Set using `sortedBy(_)` method. Default value is `.lastUpdatedDate`.
+Returns sorting criterion for returned articles. Set using `sorted(by:​)` method. Default value is `.lastUpdateDate`.
 
 ``` swift
 var sortingCriterion: SortingCriterion
@@ -113,34 +113,33 @@ var url: URL?
 
 ## Methods
 
-### `fetch(using:delay:completion:)`
+### `fetch(using:completion:)`
 
 Returns and runs a task for fetching and parsing articles described by the request, by using provided session.
 
 ``` swift
-@discardableResult func fetch(using session: ArxivSession, delay: Double = 0, completion: @escaping (Result<ArxivResponse, ArxivKitError>) -> ()) -> ArxivFetchTask
+@discardableResult func fetch(using session: ArxivSession, completion: @escaping (Result<ArxivResponse, ArxivKitError>) -> ()) -> ArxivFetchTask
 ```
 
 The completion handler takes a single `Result` argument, which is either a succesfuly
 parsed `ArxivResponse`, or an `ArxivKitError`, if one occurs.
 
-Default value of the delay is 0 seconds. Provided negative values are ignorred. If multiple tasks are programatically run in a raw,
-a 3 seconds delay between the tasks is recomended by [arxiv API manual](https://arxiv.org/help/api/user-manual).
-
 > 
+
+If multiple tasks are programatically run in a raw,
+a 3 seconds delay between the tasks is recomended by [arxiv API manual](https://arxiv.org/help/api/user-manual).
 
 #### Parameters
 
   - session: An `ArxivSession` object used for creating and running the task.
   - completion: A function to be called after the task finishes.
-  - delay: Minimal number of seconds before the task starts.
 
-### `sortedBy(_:)`
+### `sorted(by:)`
 
 Returns a new request specifying sorting criterion for returned articles.
 
 ``` swift
-func sortedBy(_ sortingCriterion: SortingCriterion) -> ArxivRequest
+func sorted(by sortingCriterion: SortingCriterion) -> ArxivRequest
 ```
 
 #### Parameters

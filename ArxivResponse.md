@@ -58,12 +58,12 @@ The `<link>` element provides a URL that can be used to retrieve this feed again
 Note that the url in the link represents the canonicalized version of the query.
 The `<link>` provides a `GET` requestable url, even if the original request was done via `POST`.
 
-### `updated`
+### `lastUpdateDate`
 
 Returns the value of arXiv feed `updated` element.
 
 ``` swift
-var updated: Date
+var lastUpdateDate: Date
 ```
 
 From [arxiv API manual](https://arxiv.org/help/api/user-manual):

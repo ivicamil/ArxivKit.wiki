@@ -29,13 +29,15 @@ var string: String
 Returns a query for retrieving the articles containing provided term in the specified field.
 
 ``` swift
-static func term(_ term: String, in field: Field) -> ArxivQuery
+static func term(_ term: String, in field: Field = .any) -> ArxivQuery
 ```
 
 ``` 
 - Parameter term: A string to search for.
-- Parameter in: An article field to be searched for provided term.
+- Parameter field: An article field to be searched for provided term.
 ```
+
+Default value of `field` parameter isis `.any`.
 
 From [arxiv API manual](https://arxiv.org/help/api/user-manual):
 
@@ -72,12 +74,12 @@ static func subject(_ subject: ArxivSubject) -> ArxivQuery
 
   - subject: An arXive subject. Possible values are defined under `ArxivSubjects` namespace.
 
-### `submitted(in:)`
+### `sumbitted(in:)`
 
 Returns a query for retrieving the articles whose first version was published in provided date interval.
 
 ``` swift
-static func submitted(in interval: DateInterval) -> ArxivQuery
+static func sumbitted(in interval: DateInterval) -> ArxivQuery
 ```
 
 #### Parameters

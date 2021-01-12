@@ -30,20 +30,20 @@ Returnes article's title.
 var title: String
 ```
 
-### `published`
+### `submissionDate`
 
 Returnes the date in which the first version of the article was submitted and processed.
 
 ``` swift
-var published: Date
+var submissionDate: Date
 ```
 
-### `updated`
+### `lastUpdateDate`
 
 Returned the date on which the current version of the article  was submitted and processed.
 
 ``` swift
-var updated: Date
+var lastUpdateDate: Date
 ```
 
 ### `summary`

@@ -16,18 +16,18 @@ Sort returned articles by relevance.
 var relevance
 ```
 
-### `lastUpdatedDate`
+### `lastUpdateDate`
 
 Sort returned articles by submission date of the most recent version.
 
 ``` swift
-var lastUpdatedDate
+var lastUpdateDate
 ```
 
-### `submitedDate`
+### `submissionDate`
 
 Sort returned articles by submission date of the first version.
 
 ``` swift
-var submitedDate
+var submissionDate
 ```
