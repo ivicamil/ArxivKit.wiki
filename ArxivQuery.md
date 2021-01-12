@@ -136,6 +136,7 @@ func excluding(_ anotherQuery: ArxivQuery) -> ArxivQuery
 
 #### Parameters
 
+  - firstQuery: The first subquery.
   - anotherQuery: A query that retrieved articles do not match.
 
 ### `allOf(_:_:)`
