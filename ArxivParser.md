@@ -6,6 +6,14 @@ A parser for arXiv API atom feed.
 public final class ArxivParser
 ```
 
+## Nested Type Aliases
+
+### `CompetionHandler`
+
+``` swift
+public typealias CompetionHandler = (Result<ArxivResponse, ArxivKitError>) -> ()
+```
+
 ## Initializers
 
 ### `init()`
@@ -23,7 +31,7 @@ public init()
 Parses provided response data into `ArxivResponse`.
 
 ``` swift
-func parse(responseData: Data, completion: @escaping (Result<ArxivResponse, ArxivKitError>) -> ())
+func parse(responseData: Data, completion: @escaping CompetionHandler)
 ```
 
 The completion handler takes a single `Result` argument, which is either a succesfuly

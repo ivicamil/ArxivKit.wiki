@@ -78,12 +78,12 @@ static func subject(_ subject: ArxivSubject) -> ArxivQuery
 
   - subject: An arXive subject. Possible values are defined under `ArxivSubjects` namespace.
 
-### `sumbitted(in:)`
+### `submitted(in:)`
 
 Returns a query for retrieving the articles whose first version was published in provided interval.
 
 ``` swift
-static func sumbitted(in interval: DateInterval) -> ArxivQuery
+static func submitted(in interval: DateInterval) -> ArxivQuery
 ```
 
 #### Parameters
