@@ -1,6 +1,6 @@
 # ArxivSubjects.OtherPhysicsSubjects
 
-Namespace for physics subject that are not classified under Physics, Astrophysics, Condensed Matter or Nonlinear Sciences .
+Namespace for physics subject that are not classified under Physics, Astrophysics, Condensed Matter or Nonlinear Sciences.
 
 ``` swift
 enum OtherPhysicsSubjects

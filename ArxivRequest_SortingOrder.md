@@ -3,8 +3,12 @@
 Specifies sorting order for articles returned by API calls.
 
 ``` swift
-public struct SortingOrder
+public struct SortingOrder: Codable
 ```
+
+## Inheritance
+
+`Codable`
 
 ## Properties
 

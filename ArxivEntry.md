@@ -3,12 +3,12 @@
 A single parsed `entry` element from arXiv API reponse.
 
 ``` swift
-public struct ArxivEntry: Hashable, Identifiable
+public struct ArxivEntry: Hashable, Codable
 ```
 
 ## Inheritance
 
-`CustomStringConvertible`, `Hashable`, `Identifiable`
+`Codable`, `CustomStringConvertible`, `Hashable`
 
 ## Properties
 

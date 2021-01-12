@@ -3,12 +3,12 @@
 A parsed arXiv API reponse.
 
 ``` swift
-public struct ArxivResponse
+public struct ArxivResponse: Codable
 ```
 
 ## Inheritance
 
-`CustomStringConvertible`
+`Codable`, `CustomStringConvertible`
 
 ## Properties
 

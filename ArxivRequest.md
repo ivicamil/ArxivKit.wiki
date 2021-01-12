@@ -3,8 +3,12 @@
 A full sppecification of an arXiv API request.
 
 ``` swift
-public struct ArxivRequest
+public struct ArxivRequest: Codable
 ```
+
+## Inheritance
+
+`Codable`
 
 ## Initializers
 

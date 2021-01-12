@@ -1,6 +1,7 @@
 <details>
 <summary>Types</summary>
 
+  - [ArxivCalendarUnit](./ArxivCalendarUnit)
   - [ArxivEntry](./ArxivEntry)
   - [ArxivEntry.Author](./ArxivEntry.Author)
   - [ArxivFetchTask](./ArxivFetchTask)

@@ -3,10 +3,14 @@
 Used to restrict term search to specific article field.
 
 ``` swift
-public struct Field
+public struct Field: Codable
 ```
 
 To search given term in any field, use `ArxivQuery.Field.any`.
+
+## Inheritance
+
+`Codable`
 
 ## Properties
 

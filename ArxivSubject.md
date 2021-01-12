@@ -3,7 +3,7 @@
 Representation of a single searchable arXiv subject.
 
 ``` swift
-public struct ArxivSubject: Hashable
+public struct ArxivSubject: Hashable, Codable
 ```
 
 Use `Subject` values with `ArxivQuery.subject` to retrieve articles belonging to the subject.
@@ -12,7 +12,7 @@ All available subject constants are defined under `ArxivSubjects` namespace.
 
 ## Inheritance
 
-`Hashable`
+`Codable`, `Hashable`
 
 ## Initializers
 

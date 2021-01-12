@@ -28,12 +28,14 @@
     Representation of a single searchable arXiv subject.
   - [SubjectTree](./SubjectTree):
     Recursive tree structure used for grouping arXiv subjects.
+  - [ArxivCalendarUnit](./ArxivCalendarUnit):
+    Calendar components relevant for searching arXiv articles by date.
   - [ArxivKitError](./ArxivKitError):
     Defines errors that can be returned from `ArxivKit` APIs.
   - [ArxivSubjects](./ArxivSubjects):
     Namespace for all Subject constants.
   - [ArxivSubjects.OtherPhysicsSubjects](./ArxivSubjects_OtherPhysicsSubjects):
-    Namespace for physics subject that are not classified under Physics, Astrophysics, Condensed Matter or Nonlinear Sciences .
+    Namespace for physics subject that are not classified under Physics, Astrophysics, Condensed Matter or Nonlinear Sciences.
   - [ArxivSubjects.CondensedMatter](./ArxivSubjects_CondensedMatter):
     Namespace for Condensed Matter subject constants.
   - [ArxivSubjects.Economy](./ArxivSubjects_Economy):

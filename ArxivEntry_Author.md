@@ -3,12 +3,12 @@
 A single parsed `author` element from arXiv API reponse.
 
 ``` swift
-public struct Author: Hashable
+public struct Author: Hashable, Codable
 ```
 
 ## Inheritance
 
-`Hashable`
+`Codable`, `Hashable`
 
 ## Properties
 

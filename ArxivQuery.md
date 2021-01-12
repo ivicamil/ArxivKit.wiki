@@ -3,7 +3,7 @@
 Specifies search criteria for arXiv request.
 
 ``` swift
-public struct ArxivQuery
+public struct ArxivQuery: Codable
 ```
 
 `ArxivQuery` represents either a search term in specified article field,
@@ -11,6 +11,10 @@ a date intervarl in which desired articles were published or updated or an arXiv
 
 Queries can be combined to construct arbitrarily complex queries by using `allOf` and `anyOf` combinators.
 It is also possible to exclude articles matching a query by using `excluding` combinator.
+
+## Inheritance
+
+`Codable`
 
 ## Properties
 
@@ -86,12 +90,36 @@ static func sumbitted(in interval: DateInterval) -> ArxivQuery
 
   - interval: Desired time interval.
 
+### `sumbitted(in:)`
+
+Returns a query for retrieving the articles whose first version was published in provided date interval.
+
+``` swift
+static func sumbitted(in interval: DateInterval?) -> ArxivQuery?
+```
+
+#### Parameters
+
+  - interval: Desired time interval.
+
 ### `lastUpdated(in:)`
 
 Returns a query for retrieving the articles whose most recent version was published in provided date interval.
 
 ``` swift
 static func lastUpdated(in interval: DateInterval) -> ArxivQuery
+```
+
+#### Parameters
+
+  - interval: Desired time interval.
+
+### `lastUpdated(in:)`
+
+Returns a query for retrieving the articles whose most recent version was published in provided date interval.
+
+``` swift
+static func lastUpdated(in interval: DateInterval?) -> ArxivQuery?
 ```
 
 #### Parameters
