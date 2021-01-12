@@ -9,14 +9,6 @@ public final class ArxivFetchTask
 Instances of the class are created indirectly, by `ArxivSession` object.
 The session retains created tasks and releases them upon completion.
 
-## Nested Type Aliases
-
-### `CompetionHandler`
-
-``` swift
-public typealias CompetionHandler = (Result<ArxivResponse, ArxivKitError>) -> ()
-```
-
 ## Properties
 
 ### `request`

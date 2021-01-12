@@ -122,7 +122,7 @@ var url: URL?
 Returns and runs a task for fetching and parsing articles described by the request, by using provided session.
 
 ``` swift
-@discardableResult func fetch(using session: ArxivSession, completion: @escaping ArxivFetchTask.CompetionHandler) -> ArxivFetchTask
+@discardableResult func fetch(using session: ArxivSession, completion: @escaping (Result<ArxivResponse, ArxivKitError>) -> ()) -> ArxivFetchTask
 ```
 
 The completion handler takes a single `Result` argument, which is either a succesfuly
