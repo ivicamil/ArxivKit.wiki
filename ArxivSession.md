@@ -32,7 +32,7 @@ If no configuration is provided, `URLSessionConfiguration.default` is used.
 Returns a task for fetching and parsing articles specified by provided request.
 
 ``` swift
-func fethTask(with request: ArxivRequest, completion: @escaping ArxivFetchTask.CompetionHandler) -> ArxivFetchTask
+public func fethTask(with request: ArxivRequest, completion: @escaping (Result<ArxivResponse, ArxivKitError>) -> ()) -> ArxivFetchTask
 ```
 
 The completion handler takes a single `Result` argument, which is either a succesfuly
