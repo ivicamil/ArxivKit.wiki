@@ -78,12 +78,12 @@ static func subject(_ subject: ArxivSubject) -> ArxivQuery
 
   - subject: An arXive subject. Possible values are defined under `ArxivSubjects` namespace.
 
-### `sumbitted(in:)`
+### `submitted(in:)`
 
 Returns a query for retrieving the articles whose first version was published in provided interval.
 
 ``` swift
-static func sumbitted(in interval: DateInterval) -> ArxivQuery
+static func submitted(in interval: DateInterval) -> ArxivQuery
 ```
 
 #### Parameters
@@ -138,32 +138,30 @@ func excluding(_ anotherQuery: ArxivQuery) -> ArxivQuery
 
   - anotherQuery: A query that retrieved articles do not match.
 
-### `allOf(_:_:_:)`
+### `allOf(_:_:)`
 
 Returns a new query for retrieving the articles matching **ALL** of the provided subqueries.
 
 ``` swift
-static func allOf(_ firstQuery: ArxivQuery, _ secondQuery: ArxivQuery, _ otherQueries: ArxivQuery) -> ArxivQuery
+static func allOf(_ firstQuery: ArxivQuery, _ otherQueries: ArxivQuery) -> ArxivQuery
 ```
 
 #### Parameters
 
   - firstQuery: The first subquery.
-  - secondQuery: The second subquery.
   - otherQueries: Additional optional subqueries.
 
-### `anyOf(_:_:_:)`
+### `anyOf(_:_:)`
 
 Returns a query for retrieving the articles matching **ANY** of the provided subqueries.
 
 ``` swift
-static func anyOf(_ firstQuery: ArxivQuery, _ secondQuery: ArxivQuery, _ otherQueries: ArxivQuery) -> ArxivQuery
+static func anyOf(_ firstQuery: ArxivQuery, _ otherQueries: ArxivQuery) -> ArxivQuery
 ```
 
 #### Parameters
 
   - firstQuery: The first subquery.
-  - secondQuery: The second subquery.
   - otherQueries: Additional optional subqueries.
 
 ### `makeRequest(scope:)`
