@@ -80,7 +80,7 @@ static func subject(_ subject: ArxivSubject) -> ArxivQuery
 
 ### `sumbitted(in:)`
 
-Returns a query for retrieving the articles whose first version was published in provided interval.
+Returns a query for retrieving the articles whose first version was published in provided date interval.
 
 ``` swift
 static func sumbitted(in interval: DateInterval) -> ArxivQuery
@@ -88,11 +88,23 @@ static func sumbitted(in interval: DateInterval) -> ArxivQuery
 
 #### Parameters
 
-  - interval: Desired date interval.
+  - interval: Desired time interval.
+
+### `sumbitted(in:)`
+
+Returns a query for retrieving the articles whose first version was published in provided date interval.
+
+``` swift
+static func sumbitted(in interval: DateInterval?) -> ArxivQuery?
+```
+
+#### Parameters
+
+  - interval: Desired time interval.
 
 ### `lastUpdated(in:)`
 
-Returns a query for retrieving the articles whose most recent version was published in provided interval.
+Returns a query for retrieving the articles whose most recent version was published in provided date interval.
 
 ``` swift
 static func lastUpdated(in interval: DateInterval) -> ArxivQuery
@@ -100,31 +112,19 @@ static func lastUpdated(in interval: DateInterval) -> ArxivQuery
 
 #### Parameters
 
-  - interval: Desired date interval.
-
-### `submitted(in:)`
-
-Returns a query for retrieving the articles whose most recent version was published in provided interval.
-
-``` swift
-static func submitted(in period: PastPeriodFromNow) -> ArxivQuery
-```
-
-#### Parameters
-
-  - interval: Desired date interval.
+  - interval: Desired time interval.
 
 ### `lastUpdated(in:)`
 
-Returns a query for retrieving the articles whose most recent version was published in provided time period.
+Returns a query for retrieving the articles whose most recent version was published in provided date interval.
 
 ``` swift
-static func lastUpdated(in period: PastPeriodFromNow) -> ArxivQuery
+static func lastUpdated(in interval: DateInterval?) -> ArxivQuery?
 ```
 
 #### Parameters
 
-  - period: Desired time period.
+  - interval: Desired time interval.
 
 ### `excluding(_:)`
 

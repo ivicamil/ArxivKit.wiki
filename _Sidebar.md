@@ -1,6 +1,7 @@
 <details>
 <summary>Types</summary>
 
+  - [ArxivCalendarUnit](./ArxivCalendarUnit)
   - [ArxivEntry](./ArxivEntry)
   - [ArxivEntry.Author](./ArxivEntry.Author)
   - [ArxivFetchTask](./ArxivFetchTask)
@@ -28,8 +29,6 @@
   - [ArxivSubjects.QuantitativeBiology](./ArxivSubjects.QuantitativeBiology)
   - [ArxivSubjects.QuantitativeFinance](./ArxivSubjects.QuantitativeFinance)
   - [ArxivSubjects.Statistics](./ArxivSubjects.Statistics)
-  - [PastPeriodFromNow](./PastPeriodFromNow)
-  - [PastPeriodFromNow.CalendarUnit](./PastPeriodFromNow.CalendarUnit)
   - [SubjectTree](./SubjectTree)
   - [Utilities](./Utilities)
 
