@@ -44,3 +44,9 @@ parsed `ArxivResponse`, or an `ArxivKitError`, if one occurs.
 
   - request: An `ArxivRequest` value that specifies the articles to be fetched by the task.
   - completion: A function to be called after the task finishes.
+
+### `publisher(with:)`
+
+``` swift
+func publisher(with request: ArxivRequest)
+```

@@ -30,12 +30,12 @@ Search sor a term inside the abstract (summary).
 var abstract
 ```
 
-### `author`
+### `authors`
 
 Search sor a term inside the authors' names.
 
 ``` swift
-var author
+var authors
 ```
 
 ### `comment`

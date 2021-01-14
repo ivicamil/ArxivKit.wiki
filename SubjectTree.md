@@ -8,7 +8,7 @@ public indirect enum SubjectTree
 
 Use for making arbitrary groups of arXiv subjects. For example, [arXiv.org](https://arxiv.org) organises
 multiple subjects under umbrella term Physics. To represent such groups together with regular subjects, this library uses `SubjectTree`.
-`ArxivSubjects.all` returns a `SubjectTree` that can be used to recursively enumerate all available subjects and their groupings as organised on [arXiv.org](https://arxiv.org).
+`SubjectTree.allSubjects` returns a `SubjectTree` that can be used to recursively enumerate all available subjects and their groupings as organised on [arXiv.org](https://arxiv.org).
 
 Other arbitrary groupings can be constructed, depending on particular needs.
 
@@ -58,4 +58,13 @@ Returns node's subject if the node is `.subject(_)` or `nil` otherwise.
 
 ``` swift
 var subject: ArxivSubject?
+```
+
+### `allSubjects`
+
+Returns a tree that can be used to recursively enumerate all available subjects
+and their groupings as organised on [arXiv.org](https:​//arxiv.org).
+
+``` swift
+var allSubjects
 ```

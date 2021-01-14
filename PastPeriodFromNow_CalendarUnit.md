@@ -1,6 +1,6 @@
 # PastPeriodFromNow.CalendarUnit
 
-Calendar components relevant for searching arXiv articles by date.
+Calendar components for constructing a period.
 
 ``` swift
 public enum CalendarUnit
