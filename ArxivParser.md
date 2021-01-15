@@ -6,14 +6,6 @@ A parser for arXiv API atom feed.
 public final class ArxivParser
 ```
 
-## Nested Type Aliases
-
-### `CompetionHandler`
-
-``` swift
-public typealias CompetionHandler = (Result<ArxivResponse, ArxivKitError>) -> ()
-```
-
 ## Initializers
 
 ### `init()`
@@ -26,29 +18,18 @@ public init()
 
 ## Methods
 
-### `parse(responseData:completion:)`
+### `parse(responseData:)`
 
 Parses provided response data into `ArxivResponse`.
 
 ``` swift
-func parse(responseData: Data, completion: @escaping CompetionHandler)
+func parse(responseData: Data) throws -> ArxivResponse
 ```
-
-The completion handler takes a single `Result` argument, which is either a succesfuly
-parsed `ArxivResponse`, or an `ArxivKitError`, if one occurs.
 
 #### Parameters
 
   - responseData: Raw data of arXiv API response.
-  - completion: A function to be called after the parsing finishes.
 
-### `abort()`
+#### Throws
 
-Aborts parsing.
-
-``` swift
-func abort()
-```
-
-After parsing is aborted, completion handler provided to `parse(responseData:completion:)`
-is called with `.failure(ArxivKitError.parsingCanceled)`.
+Throws  `ArxivKitError.parseError(_)`, `ArxivKitError.validationError(_)` or `ArxivKitError.unexpectedParseError`.

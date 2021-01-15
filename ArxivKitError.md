@@ -12,32 +12,6 @@ public enum ArxivKitError
 
 ## Enumeration Cases
 
-### `invalidRequest`
-
-Returned if `ArxivReqeust` URL cannot be constructed.
-
-``` swift
-case invalidRequest
-```
-
-> 
-
-### `taskCanceled`
-
-Returned when`ArxivFetchTask` is explicitly canceled.
-
-``` swift
-case taskCanceled
-```
-
-### `parsingCanceled`
-
-Returned when`ArxivParser` is explicitly aborted.
-
-``` swift
-case parsingCanceled
-```
-
 ### `urlDomainError`
 
 Any neworking-related error that caused failure of a fetch task.
@@ -71,4 +45,12 @@ Provided argument has a codes  from [XMLParser.ErrorCode](https:​//developer.a
 
 ``` swift
 case validationError(: Error)
+```
+
+### `unexpectedParseError`
+
+Returned when XML parser finishes without error, but returns `nil` `ArxivResponse`.
+
+``` swift
+case unexpectedParseError
 ```

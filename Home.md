@@ -32,10 +32,6 @@
     Specifies sorting criteria for  articles returned by API calls.
   - [ArxivRequestSpecification.SortingOrder](./ArxivRequestSpecification_SortingOrder):
     Specifies sorting order for articles returned by API calls.
-  - [ArxivFetchTask](./ArxivFetchTask):
-    A task used for fetching and parsing articles specified by `ArxivRequest`.
-  - [ArxivSession](./ArxivSession):
-    Enapsulates network communication and keeps track of individual fetch tasks.
   - [OtherPhysicsSubjects](./OtherPhysicsSubjects):
     Namespace for physics subject that are not classified under Physics, Astrophysics, Condensed Matter or Nonlinear Sciences.
   - [CondensedMatter](./CondensedMatter):
@@ -70,6 +66,13 @@
   - [ArxivRequest](./ArxivRequest):
     A type providing specification of aXiv API request.
 
+# Global Typealiases
+
+  - [ArxivFetchTaskCompetionHandler](./ArxivFetchTaskCompetionHandler)
+  - [ArxivFetchResultKeypath](./ArxivFetchResultKeypath)
+  - [ArxivResponseKeypath](./ArxivResponseKeypath)
+  - [ArxivErrorKeypath](./ArxivErrorKeypath)
+
 # Global Functions
 
   - [term(\_:​in:​)](./term\(_:in:\)):
@@ -84,7 +87,7 @@
     Returns a query for retrieving the articles whose most recent version was published in provided interval.
   - [lastUpdated(in:​)](./lastUpdated\(in:\)):
     Returns a query for retrieving the articles whose most recent version was published in provided time period.
-  - [allOf(\_:​)](./allOf\(_:\)):
+  - [all(\_:​)](./all\(_:\)):
     Returns a new query for retrieving the articles matching **ALL** of the provided subqueries.
-  - [anyOf(\_:​)](./anyOf\(_:\)):
+  - [any(\_:​)](./any\(_:\)):
     Returns a query for retrieving the articles matching **ANY** of the provided subqueries.

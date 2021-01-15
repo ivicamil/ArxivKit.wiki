@@ -9,7 +9,7 @@ public struct ArxivQuery: Codable
 `ArxivQuery` represents either a search term in specified article field,
 a date intervarl in which desired articles were published or updated or an arXive subject.
 
-Queries can be combined to construct arbitrarily complex queries by using `allOf` and `anyOf` combinators.
+Queries can be combined to construct arbitrarily complex queries by using `all` and `any` combinators.
 It is also possible to exclude articles matching a query by using `excluding` combinator.
 
 ## Inheritance
@@ -51,9 +51,9 @@ func excluding(_ content: () -> ArxivQueryList) -> ArxivQuery
 ```
 
 Semantics of the returned query is to exclude all the articles that match any of the provided subqueries.
-In other words, `.excluding { q1; q2; q3 }` is equivalent to `.excluding { anyOf { q1; q2; q3 } }`.
-Providing `.allOf` as the only subquery has no effect and doesn't filter out any result.
-`.excluding { allOf { q1; q2; q; } }` gives the same results as a query without calling `excluding`.
+In other words, `.excluding { q1; q2; q3 }` is equivalent to `.excluding { any { q1; q2; q3 } }`.
+Providing `.all` as the only subquery has no effect and doesn't filter out any result.
+`.excluding { all { q1; q2; q; } }` gives the same results as a query without calling `excluding`.
 
 #### Parameters
 

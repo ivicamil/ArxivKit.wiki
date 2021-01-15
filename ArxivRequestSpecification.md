@@ -115,10 +115,10 @@ var sortingOrder: SortingOrder
 
 ### `url`
 
-A URL for making arXiv API calls specified by the request or `nil` if the request is not valid.
+A URL for making arXiv API calls specified by the request.
 
 ``` swift
-var url: URL?
+var url: URL
 ```
 
 ### `description`

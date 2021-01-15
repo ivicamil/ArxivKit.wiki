@@ -3,7 +3,6 @@
 
   - [ArxivEntry](./ArxivEntry)
   - [ArxivEntry.Author](./ArxivEntry.Author)
-  - [ArxivFetchTask](./ArxivFetchTask)
   - [ArxivIdList](./ArxivIdList)
   - [ArxivKitError](./ArxivKitError)
   - [ArxivParser](./ArxivParser)
@@ -15,7 +14,6 @@
   - [ArxivRequestSpecification.SortingCriterion](./ArxivRequestSpecification.SortingCriterion)
   - [ArxivRequestSpecification.SortingOrder](./ArxivRequestSpecification.SortingOrder)
   - [ArxivResponse](./ArxivResponse)
-  - [ArxivSession](./ArxivSession)
   - [ArxivSubject](./ArxivSubject)
   - [Astrophysics](./Astrophysics)
   - [ComputerScience](./ComputerScience)
@@ -44,10 +42,20 @@
 </details>
 
 <details>
+<summary>Global Typealiases</summary>
+
+  - [ArxivErrorKeypath](./ArxivErrorKeypath)
+  - [ArxivFetchResultKeypath](./ArxivFetchResultKeypath)
+  - [ArxivFetchTaskCompetionHandler](./ArxivFetchTaskCompetionHandler)
+  - [ArxivResponseKeypath](./ArxivResponseKeypath)
+
+</details>
+
+<details>
 <summary>Global Functions</summary>
 
-  - [allOf(\_:)](./allOf\(_:\))
-  - [anyOf(\_:)](./anyOf\(_:\))
+  - [all(\_:)](./all\(_:\))
+  - [any(\_:)](./any\(_:\))
   - [lastUpdated(in:)](./lastUpdated\(in:\))
   - [subject(\_:)](./subject\(_:\))
   - [submitted(in:)](./submitted\(in:\))
