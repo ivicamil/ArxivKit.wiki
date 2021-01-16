@@ -12,8 +12,6 @@
     Represents a period from point in the past to now, defined in days,weeks, months or years.
   - [PastPeriodFromNow.CalendarUnit](./PastPeriodFromNow_CalendarUnit):
     Calendar components for constructing a period.
-  - [Utilities](./Utilities):
-    Utilites used for library development and debugging.
   - [ArxivEntry](./ArxivEntry):
     A single parsed `entry` element from arXiv API reponse.
   - [ArxivEntry.Author](./ArxivEntry_Author):
