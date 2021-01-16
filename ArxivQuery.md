@@ -47,13 +47,12 @@ var requestSpecification: ArxivRequestSpecification
 Returns a new query for retrieving the articles matching the query **AND NOT** the provided subqueries.
 
 ``` swift
-func excluding(_ content: () -> ArxivQueryList) -> ArxivQuery
+func excluding(_ content: () -> [ArxivQuery]) -> ArxivQuery
 ```
 
-Semantics of the returned query is to exclude all the articles that match any of the provided subqueries.
-In other words, `.excluding { q1; q2; q3 }` is equivalent to `.excluding { any { q1; q2; q3 } }`.
-Providing `.all` as the only subquery has no effect and doesn't filter out any result.
-`.excluding { all { q1; q2; q; } }` gives the same results as a query without calling `excluding`.
+Semantics of the returned query is to exclude the articles matching all of the provided subqueries.
+In other words, `.excluding { q1; q2; q3 }` is equivalent to `.excluding { all { q1; q2; q3 } }`.
+Use `.excluding { any { q1; q2; q3; } }` to exclude the articles mathing any of the subqueries.
 
 #### Parameters
 

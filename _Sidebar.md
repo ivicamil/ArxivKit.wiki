@@ -1,20 +1,22 @@
 <details>
 <summary>Types</summary>
 
+  - [ArxivAPIError](./ArxivAPIError)
   - [ArxivEntry](./ArxivEntry)
   - [ArxivEntry.Author](./ArxivEntry.Author)
   - [ArxivIdList](./ArxivIdList)
-  - [ArxivKitError](./ArxivKitError)
   - [ArxivParser](./ArxivParser)
+  - [ArxivParserError](./ArxivParserError)
   - [ArxivQuery](./ArxivQuery)
   - [ArxivQuery.Field](./ArxivQuery.Field)
   - [ArxivQueryBuilder](./ArxivQueryBuilder)
-  - [ArxivQueryList](./ArxivQueryList)
   - [ArxivRequestSpecification](./ArxivRequestSpecification)
   - [ArxivRequestSpecification.SortingCriterion](./ArxivRequestSpecification.SortingCriterion)
   - [ArxivRequestSpecification.SortingOrder](./ArxivRequestSpecification.SortingOrder)
   - [ArxivResponse](./ArxivResponse)
+  - [ArxivServerError](./ArxivServerError)
   - [ArxivSubject](./ArxivSubject)
+  - [ArxivURLError](./ArxivURLError)
   - [Astrophysics](./Astrophysics)
   - [ComputerScience](./ComputerScience)
   - [CondensedMatter](./CondensedMatter)
@@ -44,10 +46,15 @@
 <details>
 <summary>Global Typealiases</summary>
 
-  - [ArxivErrorKeypath](./ArxivErrorKeypath)
   - [ArxivFetchResultKeypath](./ArxivFetchResultKeypath)
   - [ArxivFetchTaskCompetionHandler](./ArxivFetchTaskCompetionHandler)
-  - [ArxivResponseKeypath](./ArxivResponseKeypath)
+
+</details>
+
+<details>
+<summary>Global Variables</summary>
+
+  - [empty](./empty)
 
 </details>
 

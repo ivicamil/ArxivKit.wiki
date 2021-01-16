@@ -32,4 +32,22 @@ func parse(responseData: Data) throws -> ArxivResponse
 
 #### Throws
 
-Throws  `ArxivKitError.parseError(_)`, `ArxivKitError.validationError(_)` or `ArxivKitError.unexpectedParseError`.
+`ArxivParserError` or `ArxivAPIError`.
+
+### `parse(_:)`
+
+Parses provided `URLSessionDataTask` result into `ArxivResponse`.
+
+``` swift
+func parse(_ result: (data: Data, response: URLResponse)) throws -> ArxivResponse
+```
+
+This is a convenience method that can be used to process `URLSession.DataTaskPublisher` result.
+
+#### Parameters
+
+  - result: A tuple containing `URLSessionDataTask` data and URL response.
+
+#### Throws
+
+`ArxivServerError`, `ArxivParserError` or `ArxivAPIError`.

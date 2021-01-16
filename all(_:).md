@@ -3,7 +3,7 @@
 Returns a new query for retrieving the articles matching **ALL** of the provided subqueries.
 
 ``` swift
-public func all(_ content: () -> ArxivQueryList) -> ArxivQuery
+public func all(_ content: () -> [ArxivQuery]) -> ArxivQuery
 ```
 
 ## Parameters

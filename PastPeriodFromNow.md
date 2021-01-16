@@ -58,9 +58,12 @@ Returns a period from `value * unit` components in the past to now.
 public static func past(_ value: Int, unit: CalendarUnit) -> PastPeriodFromNow
 ```
 
-Providing an extremely large number as `value` may result in a crash. That can, however, only happen
-by a programming mistake, as the only meaningful values are those that result in periods start date not lower than
+Even though there is no formal precondition for the upper limmit of `value`,
+providing an extremely large number  may result in a crash. That can, however, only happen
+by a programming mistake, as the only meaningful values are those that result in period's start date not lower than
 14 August 1991, the date when [arXiv.org](https://arXiv.org) was launched.
+
+> 
 
 #### Parameters
 

@@ -1,7 +1,13 @@
 # Types
 
-  - [ArxivKitError](./ArxivKitError):
-    Defines errors that can be returned from `ArxivKit` APIs.
+  - [ArxivURLError](./ArxivURLError):
+    A URL error that can be passed to arXiv fetch task completion handler.
+  - [ArxivServerError](./ArxivServerError):
+    A server error that can be passed to arXiv fetch task completion handler.
+  - [ArxivAPIError](./ArxivAPIError):
+    An error  returned by arXiv API call.
+  - [ArxivParserError](./ArxivParserError):
+    An `ArxivParser` error.
   - [PastPeriodFromNow](./PastPeriodFromNow):
     Represents a period from point in the past to now, defined in days,weeks, months or years.
   - [PastPeriodFromNow.CalendarUnit](./PastPeriodFromNow_CalendarUnit):
@@ -20,8 +26,6 @@
     Specifies search criteria for arXiv request.
   - [ArxivQuery.Field](./ArxivQuery_Field):
     Used to restrict term search to specific article field.
-  - [ArxivQueryList](./ArxivQueryList):
-    Non-empty list of queries.
   - [ArxivQueryBuilder](./ArxivQueryBuilder):
     A custom parameter attribute that constructs query list from closures.
   - [ArxivIdList](./ArxivIdList):
@@ -68,10 +72,10 @@
 
 # Global Typealiases
 
-  - [ArxivFetchTaskCompetionHandler](./ArxivFetchTaskCompetionHandler)
-  - [ArxivFetchResultKeypath](./ArxivFetchResultKeypath)
-  - [ArxivResponseKeypath](./ArxivResponseKeypath)
-  - [ArxivErrorKeypath](./ArxivErrorKeypath)
+  - [ArxivFetchTaskCompetionHandler](./ArxivFetchTaskCompetionHandler):
+    Fetch task completion handler.
+  - [ArxivFetchResultKeypath](./ArxivFetchResultKeypath):
+    A keypath for storing fetch task results.
 
 # Global Functions
 
@@ -91,3 +95,8 @@
     Returns a new query for retrieving the articles matching **ALL** of the provided subqueries.
   - [any(\_:​)](./any\(_:\)):
     Returns a query for retrieving the articles matching **ANY** of the provided subqueries.
+
+# Global Variables
+
+  - [empty](./empty):
+    Returns an empty query.
