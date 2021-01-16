@@ -223,9 +223,9 @@ cancelable = session
 
 `ArxivKit` is released under [MIT license](LICENSE). For terms and conditions of using the arXiv API itself see [arXiv API Help](https://arxiv.org/help/api).
 
-## Complete Documentation
+# Complete Documentation
 
-# Types
+## Types
 
   - [ArxivURLError](./ArxivURLError):
     A URL error that can be passed to arXiv fetch task completion handler.
@@ -290,24 +290,24 @@ cancelable = session
   - [SubjectTree](./SubjectTree):
     Recursive tree structure used for grouping arXiv subjects.
 
-# Protocols
+## Protocols
 
   - [ArxivRequest](./ArxivRequest):
     A type providing specification of aXiv API request.
 
-# Extensions
+## Extensions
 
   - [URLSession](./URLSession):
     Convenience methods for creating URL data tasks for arXiv requests.
 
-# Global Typealiases
+## Global Typealiases
 
   - [ArxivFetchTaskCompetionHandler](./ArxivFetchTaskCompetionHandler):
     Fetch task completion handler.
   - [ArxivFetchResultKeypath](./ArxivFetchResultKeypath):
     A keypath for storing fetch task results.
 
-# Global Functions
+## Global Functions
 
   - [term(\_:​in:​)](./term\(_:in:\)):
     Returns a query for retrieving the articles containing provided term in the specified field.
@@ -326,7 +326,7 @@ cancelable = session
   - [any(\_:​)](./any\(_:\)):
     Returns a query for retrieving the articles matching **ANY** of the provided subqueries.
 
-# Global Variables
+## Global Variables
 
   - [empty](./empty):
     Returns an empty query.
