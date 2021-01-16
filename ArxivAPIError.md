@@ -9,3 +9,13 @@ public struct ArxivAPIError: Error
 ## Inheritance
 
 `Error`
+
+## Properties
+
+### `description`
+
+A human-readable description of the error.
+
+``` swift
+let description: String
+```
