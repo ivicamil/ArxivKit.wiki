@@ -44,6 +44,13 @@
 </details>
 
 <details>
+<summary>Extensions</summary>
+
+  - [URLSession](./URLSession)
+
+</details>
+
+<details>
 <summary>Global Typealiases</summary>
 
   - [ArxivFetchResultKeypath](./ArxivFetchResultKeypath)
