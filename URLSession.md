@@ -20,6 +20,9 @@ The completion handler takes a single `Result` argument, which is either a succe
 parsed `ArxivResponse` or an error,  if one occurs.
 The error is either `ArxivURLError`, `ArxivServerError`, `ArxivParserError` or `ArxivAPIError`.
 
+If multiple tasks are programatically run in a raw,
+a 3 seconds delay between the tasks is recomended by [arxiv API manual](https://arxiv.org/help/api/user-manual).
+
 > 
 
 #### Parameters
@@ -40,6 +43,9 @@ When the task completes, a result is assigned to property indicated by`keyPath` 
 The  result is either a succesfuly
 parsed `ArxivResponse` or an error,  if one occurs.
 The error is either `ArxivURLError`, `ArxivServerError`, `ArxivParserError` or `ArxivAPIError`.
+
+If multiple tasks are programatically run in a raw,
+a 3 seconds delay between the tasks is recomended by [arxiv API manual](https://arxiv.org/help/api/user-manual).
 
 > 
 
