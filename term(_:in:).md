@@ -13,7 +13,7 @@ public func term(_ term: String, in field: ArxivQuery.Field = .any) -> ArxivQuer
 
 Default value of `field` parameter isis `.any`.
 
-From [arxiv API manual](https://arxiv.org/help/api/user-manual):
+From [arXiv.org](https://arxiv.org/search/):
 
 **Wildcards:**
 
