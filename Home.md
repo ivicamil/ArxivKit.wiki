@@ -68,6 +68,11 @@
   - [ArxivRequest](./ArxivRequest):
     A type providing specification of aXiv API request.
 
+# Extensions
+
+  - [URLSession](./URLSession):
+    Convenience methods for creating URL data tasks for arXiv requests.
+
 # Global Typealiases
 
   - [ArxivFetchTaskCompetionHandler](./ArxivFetchTaskCompetionHandler):
