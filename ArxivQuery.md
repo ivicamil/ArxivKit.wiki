@@ -58,12 +58,12 @@ Use `.excluding { any { q1; q2; q3; } }` to exclude the articles mathing any of 
 
   - queries: A query builder that creates list of subqueries to exclude.
 
-### `scopedTo(_:otherIDs:)`
+### `scopedTo(_:_:)`
 
 Creates a request for retrieving the articles matching the query and belonging to provided ID list.
 
 ``` swift
-func scopedTo(_ firstID: String, otherIDs: String) -> ArxivRequestSpecification
+func scopedTo(_ firstID: String, _ otherIDs: String) -> ArxivRequestSpecification
 ```
 
 To retrieve a specific version of an article, end the corresponding ID with `vN` suffix where `N` is the desired version number. If an identifier without the suffix is provided,
