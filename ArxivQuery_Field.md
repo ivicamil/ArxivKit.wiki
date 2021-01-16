@@ -16,7 +16,7 @@ To search given term in any field, use `ArxivQuery.Field.any`.
 
 ### `title`
 
-Search sor a term inside the title.
+Restricts search to title.
 
 ``` swift
 var title
@@ -24,7 +24,7 @@ var title
 
 ### `abstract`
 
-Search sor a term inside the abstract (summary).
+Restricts search to abstract (summary).
 
 ``` swift
 var abstract
@@ -32,7 +32,7 @@ var abstract
 
 ### `authors`
 
-Search sor a term inside the authors' names.
+Restricts search to authors' names.
 
 ``` swift
 var authors
@@ -40,7 +40,7 @@ var authors
 
 ### `comment`
 
-Search sor a term inside in the comment.
+Restricts search to comment.
 
 ``` swift
 var comment
@@ -48,7 +48,7 @@ var comment
 
 ### `journalReference`
 
-Search sor a term inside the journal reference.
+Restricts search to journal reference.
 
 ``` swift
 var journalReference
@@ -56,7 +56,7 @@ var journalReference
 
 ### `reportNumber`
 
-Search sor a term inside the report number.
+Restricts search to report number.
 
 ``` swift
 var reportNumber
@@ -64,7 +64,7 @@ var reportNumber
 
 ### `any`
 
-Search sor a term inside any field.
+Used for searching inside any of the above fields.
 
 ``` swift
 var any
