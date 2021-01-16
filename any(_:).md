@@ -3,10 +3,9 @@
 Returns a query for retrieving the articles matching **ANY** of the provided subqueries.
 
 ``` swift
-public func any(_ content: () -> [ArxivQuery]) -> ArxivQuery
+public func any(_ queries: () -> [ArxivQuery]) -> ArxivQuery
 ```
 
 ## Parameters
 
-  - firstQuery: The first subquery.
-  - otherQueries: Additional optional subqueries.
+  - queries: A query builder that creates list of subqueries oaf `any`.

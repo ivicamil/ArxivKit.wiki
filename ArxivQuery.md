@@ -47,7 +47,7 @@ var requestSpecification: ArxivRequestSpecification
 Returns a new query for retrieving the articles matching the query **AND NOT** the provided subqueries.
 
 ``` swift
-func excluding(_ content: () -> [ArxivQuery]) -> ArxivQuery
+func excluding(_ queries: () -> [ArxivQuery]) -> ArxivQuery
 ```
 
 Semantics of the returned query is to exclude the articles matching all of the provided subqueries.
@@ -56,8 +56,7 @@ Use `.excluding { any { q1; q2; q3; } }` to exclude the articles mathing any of 
 
 #### Parameters
 
-  - firstExcluded: A subqeuery to exclude.
-  - otherExcluded: Other optional subqueries to exclude.
+  - queries: A query builder that creates list of subqueries to exclude.
 
 ### `scopedTo(_:otherIDs:)`
 
