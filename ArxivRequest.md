@@ -16,7 +16,7 @@ Returns full specification of the request.
 var requestSpecification: ArxivRequestSpecification
 ```
 
-Conformig type decide and document configuration of the returned specification.
+Conformig types decide and document configuration of the returned specification.
 
 
 ## Properties
